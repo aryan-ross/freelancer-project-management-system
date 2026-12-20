@@ -1,0 +1,21 @@
+# Compiled classes and build output
+bin/
+out/
+*.class
+
+# IDE files
+.project
+.classpath
+.settings/
+.idea/
+*.iml
+.vscode/
+
+# Local config / secrets — never commit credentials
+*.properties
+.env
+config.local.*
+
+# OS noise
+.DS_Store
+Thumbs.db
