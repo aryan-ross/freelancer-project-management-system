@@ -53,6 +53,6 @@ public class Payment {
 
     @Override
     public String toString() {
-        return "Payment [" + paymentStatus + "] Paid: $" + amountPaid + " / $" + totalBudget;
+        return "Payment [" + paymentStatus + "] Paid: ₹" + amountPaid + " / ₹" + totalBudget;
     }
 }

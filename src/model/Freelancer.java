@@ -79,6 +79,6 @@ public class Freelancer {
 
     @Override
     public String toString() {
-        return fullName + " (" + skill + ") - $" + hourlyRate + "/hr";
+        return fullName + " (" + skill + ") - ₹" + hourlyRate + "/hr";
     }
 }

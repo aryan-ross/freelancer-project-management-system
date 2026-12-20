@@ -64,6 +64,6 @@ public class Project {
 
     @Override
     public String toString() {
-        return projectName + " [" + status + "] - Budget: $" + budget;
+        return projectName + " [" + status + "] - Budget: ₹" + budget;
     }
 }

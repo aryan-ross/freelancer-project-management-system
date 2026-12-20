@@ -39,8 +39,15 @@ a redesigned UI, live search, validation, richer reports and a security fix
 
 ## Screenshots
 
-<!-- Add screenshots here: dashboard, clients, projects, reports -->
-_Screenshots coming soon._
+Real output from the modernised app running on Windows with live MySQL data:
+
+![Dashboard](docs/screenshots/dashboard.png)
+
+| Login | Tasks (overdue highlighted) |
+|---|---|
+| ![Login](docs/screenshots/login.png) | ![Tasks](docs/screenshots/tasks.png) |
+
+![Reports](docs/screenshots/reports.png)
 
 ## Tech Stack
 
